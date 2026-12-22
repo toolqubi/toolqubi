@@ -1,8 +1,8 @@
 # ToolQubi
 
-![ToolQubi — 786 free browser tools](toolqubi-guest-post-header.jpg)
+![ToolQubi - 921 free browser tools](toolqubi-github-banner.jpg)
 
-ToolQubi is a free collection of 786 browser-based tools for images, PDFs, audio, video, text, SEO and development. Process files in bulk, download as ZIP, and get work done instantly — no sign-up, no uploads, files stay on your device.
+ToolQubi is a free collection of **921 browser-based tools** for images, PDFs, audio, video, text, SEO and development - process files in bulk, download as ZIP, and get work done instantly. No sign-up, no uploads, files stay on your device.
 
 ## Popular tools
 
@@ -15,14 +15,21 @@ ToolQubi is a free collection of 786 browser-based tools for images, PDFs, audio
 
 ## Tool categories
 
-- **Images** — compress, resize, convert and edit images in your browser
-- **PDFs** — compress, merge, split and convert PDF files
-- **Audio & video** — convert and process media files locally
-- **Text & SEO** — counters, converters, generators and SEO utilities
-- **Development** — formatters, encoders and everyday developer tools
+- **Images** - compress, resize, convert and edit images in your browser
+- **PDFs** - compress, merge, split and convert PDF files
+- **Audio & video** - convert and process media files locally
+- **Text & SEO** - counters, converters, generators and SEO utilities
+- **Development** - formatters, encoders and everyday developer tools
 
 ## Website
 
 **[https://toolqubi.com/](https://toolqubi.com/)**
 
-Free to use, no sign-up, no uploads — your files stay on your device.
+Free to use, no sign-up, no uploads - your files stay on your device.
+
+## Follow ToolQubi
+
+- [X](https://x.com/toolqubi)
+- [LinkedIn](https://www.linkedin.com/company/toolqubi)
+- [YouTube](https://youtube.com/@ToolQubi)
+- [Facebook](https://facebook.com/toolqubi)
