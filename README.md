@@ -30,6 +30,6 @@ Free to use, no sign-up, no uploads - your files stay on your device.
 ## Follow ToolQubi
 
 - [X](https://x.com/toolqubi)
-- [LinkedIn](https://www.linkedin.com/company/toolqubi)
-- [YouTube](https://youtube.com/@ToolQubi)
-- [Facebook](https://facebook.com/toolqubi)
+- [Instagram](https://www.instagram.com/toolqubi/)
+- [Facebook](https://www.facebook.com/toolqubi)
+- [YouTube](https://www.youtube.com/@toolqubi)
