@@ -33,3 +33,9 @@ Free to use, no sign-up, no uploads - your files stay on your device.
 - [Instagram](https://www.instagram.com/toolqubi/)
 - [Facebook](https://www.facebook.com/toolqubi)
 - [YouTube](https://www.youtube.com/@toolqubi)
+
+## Free Image Converter
+
+![Free image converter by ToolQubi](toolqubi-github-post-2026-12-23.jpg)
+
+Convert images in your browser with our [free image converter](https://toolqubi.com/image-converter/). It is free to use, with no sign-up and no uploads, so your files stay on your device. Explore more browser-based tools on the [ToolQubi website](https://toolqubi.com/).
