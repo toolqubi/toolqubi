@@ -39,3 +39,9 @@ Free to use, no sign-up, no uploads - your files stay on your device.
 ![Free image converter by ToolQubi](toolqubi-github-post-2026-12-23.jpg)
 
 Convert images in your browser with our [free image converter](https://toolqubi.com/image-converter/). It is free to use, with no sign-up and no uploads, so your files stay on your device. Explore more browser-based tools on the [ToolQubi website](https://toolqubi.com/).
+
+## CSS Backgrounds
+
+![CSS backgrounds cover by ToolQubi](github-cover.jpg)
+
+Create polished CSS backgrounds for websites, landing pages and UI sections with our [css background generator](https://toolqubi.com/gradient-generator/). Pick your colors, preview the gradient in your browser and copy the ready-to-use CSS for your project. It is free to use, with no sign-up and no uploads, so your work stays on your device. Explore more on the [ToolQubi website](https://toolqubi.com/).
